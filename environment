@@ -1,0 +1,7 @@
+name: python_class
+channels:
+  - defaults
+dependencies:
+  - numpy
+  - python=3.11
+prefix: /opt/anaconda3/envs/python_class
